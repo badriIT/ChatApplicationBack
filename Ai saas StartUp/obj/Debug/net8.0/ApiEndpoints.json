@@ -1,0 +1,127 @@
+[
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.Auth.Controller.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "Ai_saas_StartUp.Modules.Auth.Dtos.Request.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.Auth.Controller.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/Auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registerDto",
+        "Type": "Ai_saas_StartUp.Modules.Auth.dtos.Request.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.Chat.Contoller.ChatController",
+    "Method": "GetCHatHistory",
+    "RelativePath": "api/Chat/Get-Chat-History/{ReceiverId}/{SenderId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ReceiverId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "SenderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.Chat.Contoller.ChatController",
+    "Method": "GetUsersChatWith",
+    "RelativePath": "api/Chat/Get-Users-Chat-With",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Controllers.UserController",
+    "Method": "AddUser",
+    "RelativePath": "api/User/add-user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.user.Controller.UserController",
+    "Method": "GetAllUsersForSearch",
+    "RelativePath": "api/User/get-all-users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.user.Controller.UserController",
+    "Method": "GetCurrentUser",
+    "RelativePath": "api/User/get-current-user",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Ai_saas_StartUp.Modules.user.Controller.UserController",
+    "Method": "SearchUser",
+    "RelativePath": "api/User/search-user/{SearchKeyWord}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SearchKeyWord",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

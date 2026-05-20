@@ -1,0 +1,6 @@
+@Ai_saas_StartUp_HostAddress = http://localhost:5198
+
+GET {{Ai_saas_StartUp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
